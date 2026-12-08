@@ -166,7 +166,7 @@ class Score:
 
 class Explosin:
     """
-    
+
     """
 
 
@@ -185,8 +185,6 @@ def main():
     # bomb = Bomb((255, 0, 0), 10)
     bombs = [Bomb((255, 0, 0), 10) for _ in range(NUM_OF_BOMBS)]
     beam = None
-    bombs = [Bomb((255, 0, 0), 10) for _ in range(NUM_OF_BOMBS)]
-    beam = None  
     score = Score()  
     clock = pg.time.Clock()
     tmr = 0
